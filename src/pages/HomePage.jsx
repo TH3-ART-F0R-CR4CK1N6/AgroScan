@@ -138,9 +138,7 @@ export default function HomePage() {
       <section className="flex items-start gap-3 rounded-2xl bg-[#F4F7EC] p-4">
         <ShieldCheck size={18} className="mt-0.5 shrink-0 text-[#3E7A46]" />
         <p className="text-[12px] leading-relaxed text-[#4A5F51]">
-          AgroScan es una herramienta de apoyo: sus diagnósticos son orientativos y se basan en síntomas que tú
-          observas. Antes de invertir en insumos, confirma con un técnico agrícola o con la oficina de extensión de
-          tu zona. Ninguna foto o dato se envía a servicios externos: todo se compara en tu dispositivo.
+          AgroScan es una herramienta. Ante cualquier duda, contactar a un ingeniero agrónomo para un diagnóstico preciso.
         </p>
       </section>
     </div>
