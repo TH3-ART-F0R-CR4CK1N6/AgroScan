@@ -1,0 +1,10 @@
+[
+  { "id": "tomate", "name": "Tomate", "emoji": "🍅" },
+  { "id": "papa", "name": "Papa", "emoji": "🥔" },
+  { "id": "maiz", "name": "Maíz", "emoji": "🌽" },
+  { "id": "cafe", "name": "Café", "emoji": "☕" },
+  { "id": "frijol", "name": "Frijol", "emoji": "🫘" },
+  { "id": "lechuga", "name": "Lechuga", "emoji": "🥬" },
+  { "id": "citricos", "name": "Cítricos", "emoji": "🍊" },
+  { "id": "calabaza", "name": "Calabaza", "emoji": "🎃" }
+]

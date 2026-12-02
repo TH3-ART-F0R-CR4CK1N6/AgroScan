@@ -1,0 +1,932 @@
+[
+  {
+    "id": "tizon-temprano",
+    "name": "Tizón temprano",
+    "sci": "Alternaria solani",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "tomate",
+      "papa"
+    ],
+    "parts": [
+      "hojas",
+      "tallo",
+      "frutos"
+    ],
+    "symptoms": [
+      "manchas_marrones",
+      "anillos_concentricos",
+      "halos_amarillos",
+      "hojas_amarillas",
+      "defoliacion",
+      "puntos_negros"
+    ],
+    "summary": "Hongo que avanza de abajo hacia arriba. Las manchas cafés con anillos concéntricos son su firma y aparecen primero en las hojas viejas.",
+    "signs": [
+      "Manchas de 0,5 a 2 cm con anillos como una diana",
+      "Empieza en hojas bajas y sube",
+      "En tallo aparecen lesiones oscuras y hundidas"
+    ],
+    "treatment": {
+      "biologico": [
+        "Bacillus subtilis o Trichoderma por aspersión foliar cada 7 días",
+        "Purín de cola de caballo como refuerzo de defensas"
+      ],
+      "natural": [
+        "Corta y quema las hojas enfermas (no las dejes en el suelo)",
+        "Riego por goteo: el follaje seco frena el hongo",
+        "Caldo bordelés a dosis baja al inicio del brote"
+      ],
+      "quimico": [
+        "Fungicida con clorotalonil o mancozeb solo si el avance es fuerte",
+        "Rota principios activos para evitar resistencia"
+      ]
+    },
+    "prevention": [
+      "Semilla y plántula sana y certificada",
+      "Rotación de 2 a 3 años sin solanáceas",
+      "Tutorar y podar para que circule el aire",
+      "No mojar las hojas al regar"
+    ],
+    "image": "https://images.unsplash.com/photo-1692481060581-98c224124f12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Eric Prouzet"
+  },
+  {
+    "id": "tizon-tardio",
+    "name": "Tizón tardío",
+    "sci": "Phytophthora infestans",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "papa",
+      "tomate"
+    ],
+    "parts": [
+      "hojas",
+      "tallo",
+      "frutos"
+    ],
+    "symptoms": [
+      "manchas_marrones",
+      "moho_gris_reves",
+      "hojas_secas",
+      "tallo_negro",
+      "frutos_podridos",
+      "defoliacion"
+    ],
+    "summary": "La enfermedad más destructiva de la papa en clima fresco y húmedo. Manchas grandes que se ven negras con el rocío de la mañana.",
+    "signs": [
+      "Manchas verde oscuro a negras, grandes y con borde húmedo",
+      "En el envés, moho blancuzco con humedad",
+      "Todo el follaje puede colapsar en pocos días"
+    ],
+    "treatment": {
+      "biologico": [
+        "Trichoderma al suelo y Bacillus subtilis foliar",
+        "Extracto de ajo y cebolla como supresor en brotes tempranos"
+      ],
+      "natural": [
+        "Elimina y entierra lejos del cultivo las plantas afectadas",
+        "Reduce riego y mejora drenaje",
+        "Aporca bien para proteger tubérculos"
+      ],
+      "quimico": [
+        "Fungicida preventivo con cobre antes de lluvias",
+        "Metalaxyl solo en curas, rotando con otros grupos"
+      ]
+    },
+    "prevention": [
+      "Variedades resistentes y semilla sana",
+      "Siembra en época menos lluviosa",
+      "Surcos altos y buen drenaje",
+      "Vigilancia diaria cuando hay neblina"
+    ],
+    "image": "https://images.unsplash.com/photo-1653301652666-2773fa78925c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Andrew Horodnii"
+  },
+  {
+    "id": "pulgon",
+    "name": "Pulgones o áfidos",
+    "sci": "Aphididae",
+    "type": "plaga",
+    "severity": "media",
+    "crops": [
+      "tomate",
+      "frijol",
+      "lechuga",
+      "citricos",
+      "maiz",
+      "calabaza",
+      "papa",
+      "cafe"
+    ],
+    "parts": [
+      "hojas",
+      "tallo"
+    ],
+    "symptoms": [
+      "insectos_visibles",
+      "hojas_pegajosas",
+      "hojas_enrolladas",
+      "fumagina",
+      "mosaico",
+      "defoliacion"
+    ],
+    "summary": "Colonias de insectos pequeños en brotes tiernos y el envés. Chupan savia y transmiten virus, por eso aparecen mosaicos y hojas deformes.",
+    "signs": [
+      "Insectos de 1-3 mm verdes, negros o grises muy agrupados",
+      "Melaza pegajosa y hormigas subiendo",
+      "Brotes nuevos encrespados"
+    ],
+    "treatment": {
+      "biologico": [
+        "Libera mariquitas o crisopas (depredadores naturales)",
+        "Jabón potásico 1-2% cada 5 días",
+        "Tierra de diatomeas al pie de la planta"
+      ],
+      "natural": [
+        "Chorro de agua fuerte en el envés para desprender colonias",
+        "Trampas amarillas pegantes",
+        "Aceite de neem al atardecer"
+      ],
+      "quimico": [
+        "Evita productos de amplio espectro: matan a los enemigos naturales",
+        "Si es necesario, usa insecticidas selectivos y respeta la dosis"
+      ]
+    },
+    "prevention": [
+      "No excedas la fertilización nitrogenada",
+      "Siembra flores insectarias en los bordes",
+      "Revisa el envés de los brotes cada semana"
+    ],
+    "image": "https://images.unsplash.com/photo-1650623199075-cd26b795d251?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "sahil muhammed"
+  },
+  {
+    "id": "mosca-blanca",
+    "name": "Mosca blanca",
+    "sci": "Bemisia tabaci",
+    "type": "plaga",
+    "severity": "alta",
+    "crops": [
+      "tomate",
+      "frijol",
+      "calabaza",
+      "citricos",
+      "papa"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "insectos_visibles",
+      "hojas_pegajosas",
+      "fumagina",
+      "hojas_amarillas",
+      "mosaico",
+      "defoliacion"
+    ],
+    "summary": "Pequeños insectos blancos que vuelan al mover la planta. Su melaza tapa la hoja con hollín negro y transmiten virus.",
+    "signs": [
+      "Nubecillas blancas al tocar la planta",
+      "Adultos y ninfas en el envés",
+      "Melaza y fumagina negra sobre y debajo de hojas"
+    ],
+    "treatment": {
+      "biologico": [
+        "Encarsia formosa o Amitus como parasitoides",
+        "Beauveria bassiana foliar en las tardes",
+        "Jabón potásico + aceite de neem"
+      ],
+      "natural": [
+        "Trampas cromáticas amarillas: 10-15 por parcela",
+        "Malla en invernadero (50 mesh)",
+        "Lava el envés con agua jabonosa"
+      ],
+      "quimico": [
+        "Rotación obligatoria: la mosca blanca desarrolla resistencia rápido",
+        "Evita piretroides repetidos"
+      ]
+    },
+    "prevention": [
+      "Elimina rastrojos y malezas hospederas",
+      "Ventila bien el cultivo cubierto",
+      "Revisa plántulas antes de trasplantar"
+    ],
+    "image": "https://images.unsplash.com/photo-1795303843664-8b62bb4f9a60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Andrew Swarga"
+  },
+  {
+    "id": "arana-roja",
+    "name": "Araña roja",
+    "sci": "Tetranychus urticae",
+    "type": "plaga",
+    "severity": "media",
+    "crops": [
+      "tomate",
+      "frijol",
+      "citricos",
+      "calabaza"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "telaranas_finas",
+      "puntos_amarillos",
+      "hojas_bronceadas",
+      "hojas_secas",
+      "defoliacion"
+    ],
+    "summary": "Ácaro diminuto que prospera en calor y aire seco. Deja microrredes de telaraña y picaduras finas que dejan la hoja opaca.",
+    "signs": [
+      "Puntos claros diminutos en el haz",
+      "Telaraña fina en el envés y brotes",
+      "Puntos rojos o amarillos en movimiento con lupa"
+    ],
+    "treatment": {
+      "biologico": [
+        "Phytoseiulus persimilis, el depredador clásico",
+        "Beauveria bassiana",
+        "Azufre micronizado (no mezclar con aceite)"
+      ],
+      "natural": [
+        "Sube la humedad relativa y moja el envés",
+        "Aceite de neem cada 5 días, 3 aplicaciones"
+      ],
+      "quimico": [
+        "Acaricidas específicos rotando grupos",
+        "Nunca uses piretroides: empeoran la explosión"
+      ]
+    },
+    "prevention": [
+      "Riego de follaje en época seca",
+      "No apliques demasiado nitrógeno",
+      "Revisa el envés con lupa cada semana"
+    ],
+    "image": "https://images.unsplash.com/photo-1606321620984-201c81c23e69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Sincerely Media"
+  },
+  {
+    "id": "oidio",
+    "name": "Oídio (cenicilla)",
+    "sci": "Erysiphe spp.",
+    "type": "enfermedad",
+    "severity": "media",
+    "crops": [
+      "lechuga",
+      "calabaza",
+      "citricos",
+      "tomate",
+      "frijol"
+    ],
+    "parts": [
+      "hojas",
+      "tallo"
+    ],
+    "symptoms": [
+      "polvo_blanco",
+      "hojas_enrolladas",
+      "hojas_amarillas",
+      "hojas_secas",
+      "defoliacion"
+    ],
+    "summary": "Capa de polvo blanco harinoso sobre la superficie de la hoja. No necesita humedad libre: aparece incluso en época seca.",
+    "signs": [
+      "Polvo blanco en el haz que se quita con el dedo",
+      "Hojas que se encrespan y frenan su crecimiento",
+      "Manchas blancas redondas que se unen"
+    ],
+    "treatment": {
+      "biologico": [
+        "Bacillus subtilis semanal",
+        "Bicarbonato de potasio o leche diluida 1:9"
+      ],
+      "natural": [
+        "Caldo de azufre (a menos de 30 °C)",
+        "Aumenta la circulación de aire y quita hojas afectadas"
+      ],
+      "quimico": [
+        "Fungicidas con azufre, miconazol o triadimefon en rotación"
+      ]
+    },
+    "prevention": [
+      "No amontones la siembra",
+      "Sombra ligera en días muy calurosos",
+      "Variedades tolerantes cuando existan"
+    ],
+    "image": "https://images.unsplash.com/photo-1549814943-df55d0450ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Jesper Aggergaard"
+  },
+  {
+    "id": "mildiu-velloso",
+    "name": "Mildiú velloso",
+    "sci": "Pseudoperonospora / Peronospora",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "lechuga",
+      "calabaza"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "manchas_amarillas",
+      "moho_gris_reves",
+      "bordes_secados",
+      "hojas_secas",
+      "defoliacion"
+    ],
+    "summary": "Manchas amarillas limitadas por las nervaduras y un moho gris-violáceo en el envés. Crece rápido con humedad alta y noches frescas.",
+    "signs": [
+      "Manchas amarillas angulares que el nervio delimita",
+      "Vello gris violáceo en el envés húmedo",
+      "Hojas que terminan secándose desde el borde"
+    ],
+    "treatment": {
+      "biologico": [
+        "Trichoderma y Bacillus subtilis preventivos",
+        "Fosfito de potasio como inductor de defensas"
+      ],
+      "natural": [
+        "Elimina hojas afectadas temprano",
+        "Riega en la mañana y a la base",
+        "Reduce densidad de siembra"
+      ],
+      "quimico": [
+        "Cobre preventivo antes de períodos húmedos",
+        "Rota con fosfonatos para no generar resistencia"
+      ]
+    },
+    "prevention": [
+      "Distancias de siembra amplias",
+      "Acolchado para evitar salpicaduras",
+      "Riego por goteo",
+      "Ventilación en invernadero"
+    ],
+    "image": "https://images.unsplash.com/photo-1791214561246-b09c29d93a24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Divaris Shirichena"
+  },
+  {
+    "id": "roya-cafe",
+    "name": "Roya del café",
+    "sci": "Hemileia vastatrix",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "cafe"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "moho_anaranjado",
+      "manchas_amarillas",
+      "defoliacion",
+      "hojas_secas"
+    ],
+    "summary": "El problema sanitario más caro del café. Polvo anaranjado en el envés y amarillamiento del haz; si no se controla, el árbol se defolia y baja la producción.",
+    "signs": [
+      "Manchas amarillas pálidas en el haz",
+      "Polvo anaranjado que mancha el dedo en el envés",
+      "Defoliación fuerte tras la cosecha"
+    ],
+    "treatment": {
+      "biologico": [
+        "Bacillus subtilis y Trichoderma en aspersión foliar",
+        "Manejo de sombra para reducir humedad en el dosel"
+      ],
+      "natural": [
+        "Nutrición balanceada con potasio y calcio",
+        "Recolecta y entierra hojas caídas",
+        "Podas sanitarias que abran el cafetal"
+      ],
+      "quimico": [
+        "Fungicidas a base de cobre en pre-lluvia",
+        "Triazoles en rotación solo con umbral alto de incidencia"
+      ]
+    },
+    "prevention": [
+      "Variedades resistentes (Castillo, Obata, Costa Rica 95)",
+      "Densidad adecuada y poda anual",
+      "Vigilancia mensual en época de lluvias",
+      "Sombra regulada al 40-50%"
+    ],
+    "image": "https://images.unsplash.com/photo-1620055494738-248ba57ed714?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Jovana Askrabic"
+  },
+  {
+    "id": "broca-cafe",
+    "name": "Broca del café",
+    "sci": "Hypothenemus hampei",
+    "type": "plaga",
+    "severity": "alta",
+    "crops": [
+      "cafe"
+    ],
+    "parts": [
+      "frutos"
+    ],
+    "symptoms": [
+      "frutos_perforados",
+      "frutos_negros",
+      "larvas_visibles"
+    ],
+    "summary": "Escarabajo de 1,5 mm que perfora el grano y se reproduce dentro. El orificio en la cereza y los frutos negros que se caen son la señal.",
+    "signs": [
+      "Orificio pequeño en la punta de la cereza",
+      "Frutos negros que caen al suelo",
+      "Polvo café en la despulpadora"
+    ],
+    "treatment": {
+      "biologico": [
+        "Beauveria bassiana al suelo y al follaje (muy usado y efectivo)",
+        "Avispas parasitoides como Cephalonomia stephanoderis"
+      ],
+      "natural": [
+        "Re-recolección de frutos del suelo y del árbol",
+        "Trampas con alcohol metanol:etanol 1:1",
+        "Recolecta oportuna: no dejes cerezas maduras"
+      ],
+      "quimico": [
+        "Endosulfán y similares están prohibidos en muchos países: no los uses",
+        "Solo productos autorizados localmente, dirigidos al fruto"
+      ]
+    },
+    "prevention": [
+      "Re-recolección después de cada cosecha",
+      "Trampas permanentes por hectárea",
+      "Sombra y nutrición que adelanten la cosecha uniforme"
+    ],
+    "image": "https://images.unsplash.com/photo-1764322666888-56a0fdd7e2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "The Manh"
+  },
+  {
+    "id": "cogollero",
+    "name": "Gusano cogollero",
+    "sci": "Spodoptera frugiperda",
+    "type": "plaga",
+    "severity": "alta",
+    "crops": [
+      "maiz"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "agujeros_hojas",
+      "excremento",
+      "cogollo_danado",
+      "larvas_visibles"
+    ],
+    "summary": "La larva se esconde en el cogollo y lo destruye. Aprende a distinguir el daño de otros gusanos por la forma irregular de los agujeros y el aserrín húmedo.",
+    "signs": [
+      "Agujeros irregulares y grandes en hojas jóvenes",
+      "Aserrín húmedo o excremento en el cogollo",
+      "El cogollo se ve comido desde el centro"
+    ],
+    "treatment": {
+      "biologico": [
+        "Bacillus thuringiensis (B.t.) dirigido al cogollo",
+        "Liberación de Trichogramma y Nematectinas biológicas",
+        "Virus de la poliedrosis nuclear cuando está disponible"
+      ],
+      "natural": [
+        "Aplicación dirigida a la roseta en las últimas horas del día",
+        "Aceite de neem sobre larvas pequeñas",
+        "Cultivos trampa y bordes con maíz más temprano"
+      ],
+      "quimico": [
+        "Insecticida solo con larvas pequeñas (menos de 1,5 cm)",
+        "Rota modos de acción: es una plaga con alta resistencia"
+      ]
+    },
+    "prevention": [
+      "Siembra escalonada y asociada",
+      "Monitoreo desde la emergencia (revisa 10 plantas por lote)",
+      "Control de malezas hospederas",
+      "Evita exceso de nitrógeno"
+    ],
+    "image": "https://images.unsplash.com/photo-1562224451-3a2593f83e47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Sander Mathlener"
+  },
+  {
+    "id": "roya-maiz",
+    "name": "Roya del maíz",
+    "sci": "Puccinia sorghi",
+    "type": "enfermedad",
+    "severity": "media",
+    "crops": [
+      "maiz"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "pustulas_marrones",
+      "manchas_amarillas",
+      "hojas_secas",
+      "defoliacion"
+    ],
+    "summary": "Pústulas cafés que se abren y liberan polvo anaranjado. Normalmente leve: solo preocupa si aparece antes de la floración.",
+    "signs": [
+      "Bultos pequeños cafés en el haz y el envés",
+      "Polvo anaranjado al frotar la hoja",
+      "Hojas con muchas pústulas que amarillean"
+    ],
+    "treatment": {
+      "biologico": [
+        "Bacillus subtilis foliar preventivo",
+        "Nutrición con zinc y potasio para tolerancia"
+      ],
+      "natural": [
+        "Riega y fertiliza para reducir estrés",
+        "Retira rastrojos infectados",
+        "Evita siembras muy tardías"
+      ],
+      "quimico": [
+        "Fungicidas triazoles solo en ataques tempranos severos"
+      ]
+    },
+    "prevention": [
+      "Híbridos tolerantes",
+      "Rotación de cultivo",
+      "Siembra en la fecha recomendada",
+      "Densidad adecuada de plantas"
+    ],
+    "image": "https://images.unsplash.com/photo-1715022646789-f0dc73a385a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Eric Prouzet"
+  },
+  {
+    "id": "mancha-bacteriana",
+    "name": "Mancha bacteriana",
+    "sci": "Xanthomonas spp.",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "tomate",
+      "frijol"
+    ],
+    "parts": [
+      "hojas",
+      "frutos"
+    ],
+    "symptoms": [
+      "manchas_marrones",
+      "halos_amarillos",
+      "frutos_manchas",
+      "defoliacion",
+      "lesiones_hundidas"
+    ],
+    "summary": "Bacteria que se mueve con el salpique de lluvia y herramientas. Manchas oscuras con halo amarillo, con olor y aspecto baboso en el borde.",
+    "signs": [
+      "Manchas angulares entre nervaduras con halo amarillo",
+      "En frutos, pequeñas manchas elevadas y corchosas",
+      "Avanza después de lluvias con viento"
+    ],
+    "treatment": {
+      "biologico": [
+        "Bacillus subtilis en aspersión preventiva",
+        "Extractos de eucalipto o ajo en aplicaciones semanales"
+      ],
+      "natural": [
+        "Cobre fijo (oxicloruro) tras el periodo de lluvia",
+        "Desinfecta tijeras y manos con alcohol",
+        "No trabajes con el cultivo mojado"
+      ],
+      "quimico": [
+        "No hay curas: los bactericidas son protectores",
+        "Evita el uso repetido de cobre por fitotoxicidad"
+      ]
+    },
+    "prevention": [
+      "Semilla desinfectada y trasplantes sanos",
+      "Riego por goteo, nunca aspersión",
+      "Rotación con gramíneas",
+      "Acolchado contra salpique"
+    ],
+    "image": "https://images.unsplash.com/photo-1616075278464-3f3d5f03c6b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Margaret Jaszowska"
+  },
+  {
+    "id": "fusarium",
+    "name": "Marchitez por Fusarium",
+    "sci": "Fusarium oxysporum",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "tomate",
+      "frijol",
+      "lechuga",
+      "papa"
+    ],
+    "parts": [
+      "raices",
+      "tallo",
+      "hojas"
+    ],
+    "symptoms": [
+      "marchitez",
+      "tallo_pardo",
+      "raices_podridas",
+      "hojas_amarillas",
+      "enanismo",
+      "defoliacion"
+    ],
+    "summary": "El hongo entra por la raíz y tapa el sistema de transporte. La planta se marchita desde un lado, y el tallo muestra un anillo cafés o rojizo por dentro.",
+    "signs": [
+      "Marchitez de un lado o en las horas calientes",
+      "Corte del tallo: anillo rojizo-café",
+      "Las hojas bajas amarillean y la planta no se recupera con riego"
+    ],
+    "treatment": {
+      "biologico": [
+        "Trichoderma harzianum al trasplante y en el suelo",
+        "Bacillus subtilis en drench semanal"
+      ],
+      "natural": [
+        "Arranca y retira plantas muertas con la raíz",
+        "Solariza el suelo con plástico húmedo",
+        "Enmiendas orgánicas maduras y buen drenaje"
+      ],
+      "quimico": [
+        "La fumigación no cura: los fungicidas de suelo son preventivos",
+        "Evita repetir el mismo producto en el mismo lote"
+      ]
+    },
+    "prevention": [
+      "Variedades resistentes y portainjertos",
+      "Rotación de 4+ años con gramíneas",
+      "Nunca riegues desde un lote enfermo al sano",
+      "pH y nutrición equilibrados"
+    ],
+    "image": null,
+    "credit": null
+  },
+  {
+    "id": "nematodos",
+    "name": "Nematodos agalladores",
+    "sci": "Meloidogyne spp.",
+    "type": "plaga",
+    "severity": "alta",
+    "crops": [
+      "tomate",
+      "papa",
+      "frijol",
+      "lechuga",
+      "cafe"
+    ],
+    "parts": [
+      "raices"
+    ],
+    "symptoms": [
+      "nodulos_raices",
+      "enanismo",
+      "marchitez",
+      "hojas_amarillas",
+      "raices_escasas"
+    ],
+    "summary": "Gusanos microscópicos del suelo que forman agallas en la raíz. La planta queda enana, amarilla y se marchita aunque el suelo tenga agua.",
+    "signs": [
+      "Nódulos o agallas redondas en la raíz",
+      "Raíz corta y sin raicillas finas",
+      "Crecimiento desigual en el lote, peor en el mismo sitio cada ciclo"
+    ],
+    "treatment": {
+      "biologico": [
+        "Paecilomyces lilacinus o Purpureocillium al suelo",
+        "Estiércol bien maduro con alto contenido orgánico",
+        "Pasto o maíz como cultivo trampa"
+      ],
+      "natural": [
+        "Solarización con plástico húmedo por 4-6 semanas",
+        "Tagetes (cempasúchil) como planta antagonista",
+        "Injerto sobre portainjerto resistente"
+      ],
+      "quimico": [
+        "Nematicidas son muy tóxicos: úsalos solo con asesoría profesional"
+      ]
+    },
+    "prevention": [
+      "Material de siembra libre de suelo enfermo",
+      "Rotación con gramíneas",
+      "Limpia aperos entre lotes",
+      "Riego sin inundar el lote"
+    ],
+    "image": "https://images.unsplash.com/photo-1749135840537-3e0ece049413?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Benjamin Hibbert-Hingston"
+  },
+  {
+    "id": "deficiencia-nitrogeno",
+    "name": "Deficiencia de nitrógeno",
+    "sci": "Problema nutricional",
+    "type": "deficiencia",
+    "severity": "baja",
+    "crops": [
+      "tomate",
+      "maiz",
+      "lechuga",
+      "papa",
+      "frijol",
+      "calabaza",
+      "citricos"
+    ],
+    "parts": [
+      "hojas",
+      "tallo"
+    ],
+    "symptoms": [
+      "hojas_amarillas",
+      "enanismo",
+      "defoliacion",
+      "hojas_secas"
+    ],
+    "summary": "No es una plaga ni una enfermedad: la planta no tiene suficiente nitrógeno. Amarillea uniformemente, empezando por las hojas viejas, y crece lenta.",
+    "signs": [
+      "Amarillo uniforme en hojas bajas, nervios incluidos",
+      "Plantas pequeñas y tallos delgados",
+      "El lote entero se ve parejo, sin manchas"
+    ],
+    "treatment": {
+      "biologico": [
+        "Compost maduro o humus de lombriz al pie",
+        "Abonos verdes de leguminosas",
+        "Bocashi fermentado"
+      ],
+      "natural": [
+        "Aplicación foliar de líquido de estiércol diluido",
+        "Surcos con compost antes del trasplante",
+        "Cobertura de material orgánico"
+      ],
+      "quimico": [
+        "Urea o nitrato en dosis baja y única",
+        "No excedas: en exceso atrae pulgones y debilita la planta"
+      ]
+    },
+    "prevention": [
+      "Análisis de suelo cada ciclo",
+      "Fertilización fraccionada según etapa",
+      "Rotación con leguminosas",
+      "Evita el lavado por riego excesivo"
+    ],
+    "image": "https://images.unsplash.com/photo-1667653108505-49cc6af4b3d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Ian Talmacs"
+  },
+  {
+    "id": "minador",
+    "name": "Minador de la hoja",
+    "sci": "Liriomyza spp.",
+    "type": "plaga",
+    "severity": "baja",
+    "crops": [
+      "tomate",
+      "papa",
+      "frijol",
+      "calabaza"
+    ],
+    "parts": [
+      "hojas"
+    ],
+    "symptoms": [
+      "galerias",
+      "puntos_amarillos",
+      "hojas_secas",
+      "defoliacion"
+    ],
+    "summary": "La larva vive dentro de la hoja y deja túneles claros en zigzag. Rara vez mata, pero reduce la fotosíntesis y abre la puerta a hongos.",
+    "signs": [
+      "Líneas serpenteantes blanquecinas dentro de la hoja",
+      "Puntos diminutos de puesta en el haz",
+      "Hojas con muchos túneles que se secan"
+    ],
+    "treatment": {
+      "biologico": [
+        "Diglyphus isaea o Opius como parasitoides",
+        "Abamectina natural solo si hace falta",
+        "Aceite de neem sobre larvas recién iniciadas"
+      ],
+      "natural": [
+        "Trampas amarillas para adultos",
+        "Corta y retira las hojas muy minadas",
+        "Evita el exceso de nitrógeno"
+      ],
+      "quimico": [
+        "La mayoría de casos no justifica insecticida",
+        "Nunca apliques piretroides: eliminan a los parasitoides"
+      ]
+    },
+    "prevention": [
+      "Monitoreo semanal del envés",
+      "Malezas hospederas controladas",
+      "Variedades y asociaciones diversas"
+    ],
+    "image": "https://images.unsplash.com/photo-1616075278464-3f3d5f03c6b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Margaret Jaszowska"
+  },
+  {
+    "id": "babosas",
+    "name": "Babosas y caracoles",
+    "sci": "Moluscos",
+    "type": "plaga",
+    "severity": "media",
+    "crops": [
+      "lechuga",
+      "frijol",
+      "calabaza",
+      "tomate"
+    ],
+    "parts": [
+      "hojas",
+      "tallo",
+      "frutos"
+    ],
+    "symptoms": [
+      "agujeros_hojas",
+      "baba",
+      "defoliacion",
+      "larvas_visibles"
+    ],
+    "summary": "Atacan de noche y dejan agujeros irregulares y un rastro brillante. Prefieren plántulas y hojas tiernas bajas.",
+    "signs": [
+      "Rastro brillante de baba",
+      "Agujeros irregulares en hojas bajas y frutos tocando el suelo",
+      "Se esconden en la base bajo terrones"
+    ],
+    "treatment": {
+      "biologico": [
+        "Beauveria bassiana al suelo",
+        "Patos o gallinas controladas en el borde",
+        "Trampas de tablas húmedas para recogerlos"
+      ],
+      "natural": [
+        "Barrera de ceniza, aserrín o cáscara de huevo alrededor",
+        "Riego matutino y revisión nocturna",
+        "Trampas de cerveza enterrada"
+      ],
+      "quimico": [
+        "Cebos con metaldehído con moderación y lejos de niños y mascotas"
+      ]
+    },
+    "prevention": [
+      "Elimina refugios húmedos y malezas",
+      "Eleva bandejas de semillero",
+      "Poda las hojas que tocan el suelo"
+    ],
+    "image": "https://images.unsplash.com/photo-1641905000884-5af0455739d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Sifat Niloy"
+  },
+  {
+    "id": "hlb-citricos",
+    "name": "Amarillamiento de cítricos (HLB)",
+    "sci": "Candidatus Liberibacter / Diaphorina citri",
+    "type": "enfermedad",
+    "severity": "alta",
+    "crops": [
+      "citricos"
+    ],
+    "parts": [
+      "hojas",
+      "frutos"
+    ],
+    "symptoms": [
+      "mosaico",
+      "manchas_amarillas",
+      "frutos_deformes",
+      "hojas_amarillas",
+      "enanismo",
+      "defoliacion"
+    ],
+    "summary": "Enfermedad grave transmitida por el psílido asiático. Las hojas muestran manchas asimétricas y los frutos son pequeños, deformes y se caen. No tiene cura.",
+    "signs": [
+      "Amarillamiento en manchas, con una mitad de la hoja verde",
+      "Frutos pequeños, torcidos y con semillas abortadas",
+      "Insectos pequeños angulados en brotes nuevos"
+    ],
+    "treatment": {
+      "biologico": [
+        "Control del insecto vector: Tamarixia radiata",
+        "Beauveria bassiana en brotes nuevos",
+        "Nutrición foliar con microelementos para sostener el árbol"
+      ],
+      "natural": [
+        "Elimina ramas enfermas y árboles muy afectados",
+        "Malla en vivero",
+        "Riego y nutrición para reducir estrés"
+      ],
+      "quimico": [
+        "Solo manejo del psílido, dirigido a brotes nuevos",
+        "Rota modos de acción para no generar resistencia"
+      ]
+    },
+    "prevention": [
+      "Plántulas certificadas y de vivero legal",
+      "Vigilancia de brotes tiernos",
+      "Barreras de viento y nuevas siembras sanas",
+      "Consulta a la autoridad fitosanitaria de tu zona"
+    ],
+    "image": "https://images.unsplash.com/photo-1603736105517-55d3f7f18f73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "credit": "Jason Richard"
+  }
+]
