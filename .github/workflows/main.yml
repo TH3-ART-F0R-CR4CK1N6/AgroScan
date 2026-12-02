@@ -1,0 +1,46 @@
+
+name: Migrar AgroScan
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  migrar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Crear rama de prueba
+        run: git switch -c agroscan-supabase-v2
+
+      - name: Extraer proyecto
+        run: |
+          unzip -o AgroScan-independiente.zip
+          test -f package.json
+          test -d src
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Comprobar compilacion
+        run: npm run build
+
+      - name: Guardar codigo fuente
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm AgroScan-independiente.zip
+          git add .
+          git reset -- node_modules dist
+          git commit -m "Migrar AgroScan a Supabase"
+          git push origin agroscan-supabase-v2
