@@ -37,9 +37,7 @@ export default function HomePage() {
             Descubre qué está atacando tu cultivo
           </h1>
           <p className="mt-3 max-w-lg text-[13.5px] leading-relaxed text-white/80 sm:text-[15px]">
-            Un cuestionario guiado sobre lo que ves en tu planta —o una foto que tu propio teléfono mide en
-            color, sin IA— compara tus respuestas con fichas de plagas, enfermedades y deficiencias. Sin adivinar:
-            si no hay certeza, te mostramos varias posibilidades.
+            Un diagnóstico guiado sobre lo que ves en tu planta o una foto que tu propio teléfono mide en color, compara tus respuestas con fichas de plagas, enfermedades y deficiencias. Sin adivinar: si no hay certeza, te mostramos varias posibilidades.
           </p>
 
           <div className="mt-6 flex flex-wrap items-center gap-2.5">
