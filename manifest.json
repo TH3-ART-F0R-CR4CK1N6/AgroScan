@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "name": "AgroScan",
+  "short_name": "AgroScan",
+  "description": "Detecta señales, protege tus cultivos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f1",
+  "theme_color": "#faf8f1",
+  "icons": [
+    {
+      "src": "/icon-192.png?v=1796181747181",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png?v=1796181747181",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/maskable-192.png?v=1796181747181",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/maskable-512.png?v=1796181747181",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
