@@ -1,6 +1,6 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { HashRouter, Routes, Route, NavLink, useLocation } from 'react-router-dom'
-import { Home, ScanLine, BookOpen, History as HistoryIcon, Sprout, Lock } from 'lucide-react'
+import { Home, ScanLine, BookOpen, History as HistoryIcon, Sprout, Lock, Moon, Sun } from 'lucide-react'
 import HomePage from './pages/HomePage'
 import IdentifyPage from './pages/IdentifyPage'
 import LibraryPage from './pages/LibraryPage'
@@ -33,6 +33,9 @@ function Brand({ compact = false }) {
 function Shell() {
   const location = useLocation()
   const scrollRef = useRef(null)
+  const [dark, setDark] = useState(() => { try { return localStorage.getItem('agroscan-theme') === 'dark' } catch { return false } })
+  useEffect(() => { document.documentElement.classList.toggle('agro-dark', dark); try { localStorage.setItem('agroscan-theme', dark ? 'dark' : 'light') } catch {} }, [dark])
+  const themeButton = (mobile = false) => <button type="button" aria-label={dark ? 'Activar modo claro' : 'Activar modo oscuro'} aria-pressed={dark} onClick={() => setDark(v => !v)} className="agro-theme-button flex min-h-[40px] items-center justify-center gap-2 rounded-xl border px-3 text-[13px] font-semibold">{dark ? <Sun size={18}/> : <Moon size={18}/>} {!mobile && (dark ? 'Modo claro' : 'Modo oscuro')}</button>
 
   useEffect(() => {
     if (scrollRef.current) scrollRef.current.scrollTop = 0
@@ -64,6 +67,7 @@ function Shell() {
           </nav>
         </div>
         <div className="space-y-3">
+          {themeButton()}
           <div className="rounded-2xl bg-[#F4F7EC] p-3.5 text-[11.5px] leading-relaxed text-[#5C6F60]">
             <p className="mb-1 font-semibold text-[#14432A]">Diagnóstico orientativo</p>
             Basado en reglas y síntomas que tú observas. Contrasta en campo antes de aplicar tratamientos costosos.
@@ -87,6 +91,7 @@ function Shell() {
         <header className="flex items-center justify-between border-b border-[#15301F]/10 bg-[#FAF8F1]/95 px-4 py-3 pt-[calc(env(safe-area-inset-top,0px)+0.75rem)] backdrop-blur md:hidden">
           <Brand compact />
           <div className="flex items-center gap-2">
+            {themeButton(true)}
             <span className="hidden rounded-full bg-[#EEF4E4] px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-wider text-[#3E7A46] sm:inline-block">
               reglas + cámara
             </span>

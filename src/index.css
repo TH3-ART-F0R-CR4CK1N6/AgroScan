@@ -93,3 +93,17 @@ body {
 ::selection {
   background: rgba(183, 217, 84, 0.55);
 }
+
+/* AgroScan dark theme */
+html.agro-dark { color-scheme: dark; --color-bg: 15 26 20; }
+.agro-theme-button { border-color: #8a9a8d66; color: #3e7a46; }
+.agro-dark body { color: #e2eee4; }
+.agro-dark .agro-theme-button { color: #c5e78a; }
+.agro-dark .card { background: #1b2b22; border-color: #354b3c; box-shadow: none; }
+.agro-dark :is([class*="bg-[#FAF8F1]"],[class*="bg-[#F7F9F2]"]) { background-color: #101c15; }
+.agro-dark :is([class~="bg-white"],[class*="bg-white/"]) { background-color: #1b2b22; }
+.agro-dark :is([class*="bg-[#F4"],[class*="bg-[#F3"],[class*="bg-[#F5"],[class*="bg-[#F6"],[class*="bg-[#F8"],[class*="bg-[#FB"],[class*="bg-[#FC"],[class*="bg-[#EE"],[class*="bg-[#ED"],[class*="bg-[#E8"],[class*="bg-[#E7"],[class*="bg-[#FBE"]) { background-color: #263c2e; }
+.agro-dark :is([class*="text-[#15"],[class*="text-[#26"],[class*="text-[#14"],[class*="text-[#3E"],[class*="text-[#4A"],[class*="text-[#5C"],[class*="text-[#7A"],[class*="text-[#8A"],[class*="text-[#2C"],[class*="text-[#5B"],[class*="text-[#8E"]) { color: #c5ddc9; }
+.agro-dark :is(input,textarea,select) { background-color: #18271e; color: #e2eee4; border-color: #48604e; }
+.agro-dark [class*="border-[#15301F]"] { border-color: #354b3c; }
+.agro-dark [class*="hover:bg-[#EEF4E4]"]:hover { background-color: #354b3c; }

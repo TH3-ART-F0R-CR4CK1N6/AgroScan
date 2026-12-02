@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import {
   ArrowLeft,
@@ -36,6 +37,30 @@ function Block({ icon: Icon, title, items, tone, text }) {
       </ul>
     </div>
   )
+}
+
+function VisualCompare({ pest }) {
+  const [file, setFile] = useState(null)
+  const [url, setUrl] = useState('')
+  const [error, setError] = useState('')
+  useEffect(() => {
+    if (!file) { setUrl(''); return }
+    const objectUrl = URL.createObjectURL(file)
+    setUrl(objectUrl)
+    return () => URL.revokeObjectURL(objectUrl)
+  }, [file])
+  return <section className="card p-4 space-y-3">
+    <h2 className="font-display text-xl font-semibold text-[#15301F]">Comparador visual</h2>
+    <p className="text-sm text-[#5C6F60]">Compara tu planta con la fotografía de referencia de {pest.name}. Observa manchas, color y forma de las lesiones.</p>
+    <div className="grid grid-cols-2 gap-2">
+      <div className="min-w-0"><p className="mb-2 text-xs font-semibold">Referencia</p><Photo src={pest.image} alt={pest.name} credit={pest.credit} className="h-44 w-full rounded-xl sm:h-64"/></div>
+      <div className="min-w-0"><p className="mb-2 text-xs font-semibold">Tu planta</p><div className="flex h-44 items-center justify-center overflow-hidden rounded-xl bg-[#EEF4E4] sm:h-64">{url ? <img src={url} alt="Tu planta" className="h-full w-full object-contain" onError={() => setError('No se pudo mostrar esta imagen. Prueba con JPG o PNG.')}/> : <span className="p-3 text-center text-xs text-[#5C6F60]">Selecciona una fotografía</span>}</div></div>
+    </div>
+    <label className="block text-sm font-semibold">Cargar fotografía<input type="file" accept="image/*" className="mt-2 block w-full text-xs" onChange={e => { const f = e.target.files?.[0]; if (!f) return; if (!f.type.startsWith('image/') || f.size > 20*1024*1024) { setError('Selecciona una imagen de hasta 20 MB.'); return } setError(''); setFile(f); e.target.value = '' }}/></label>
+    {error && <p role="alert" className="text-sm">{error}</p>}
+    {file && <button type="button" className="rounded-xl border px-3 py-2 text-sm" onClick={() => {setFile(null);setError('')}}>Quitar fotografía</button>}
+    <p className="text-xs text-[#5C6F60]">Comparación manual, sin IA. Tu foto permanece en tu dispositivo. No confirma un diagnóstico.</p>
+  </section>
 }
 
 export default function PestDetailPage() {
@@ -108,6 +133,7 @@ export default function PestDetailPage() {
         </div>
 
         <div className="space-y-3">
+          <VisualCompare key={pestId} pest={pest} />
           <div className="card p-4">
             <div className="mb-2 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wide text-[#5C6F60]">
               <Eye size={14} strokeWidth={2.5} /> Síntomas típicos
